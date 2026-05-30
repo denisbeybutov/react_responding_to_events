@@ -9,7 +9,7 @@ function App() {
 
   return (
     <>
-      Hello
+      Hello2
     </>
   )
 }
